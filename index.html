@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TheBanglaBoss</title>
+    
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <link href="https://fonts.googleapis.com/css2?family=Ms+Madi&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --neon-pink: #ff00de;
+            --neon-cyan: #00f2fe;
+            --bg-dark: #050608;
+            --text-main: #ffffff;
+            --glass-bg: rgba(0, 0, 0, 0.6);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-dark);
+            background-image: url('bg-expanded.png');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: var(--text-main);
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        /* Neon Header */
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .header-title-neon {
+            font-family: 'Ms Madi', cursive;
+            font-size: 4.5rem;
+            color: var(--neon-pink);
+            text-shadow: 0 0 10px var(--neon-pink), 0 0 20px rgba(255, 0, 222, 0.7);
+            margin: 0;
+            display: inline-block;
+            padding: 10px 25px;
+            border: 3px solid var(--neon-cyan);
+            border-radius: 12px;
+            box-shadow: 0 0 15px var(--neon-cyan);
+        }
+
+        /* Bio Sectie */
+        .bio {
+            text-align: center;
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            padding: 20px;
+            border-radius: 15px;
+            margin: 20px 0 30px 0;
+            max-width: 400px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            line-height: 1.6;
+        }
+
+        .bio p {
+            margin: 5px 0;
+            font-size: 1.05rem;
+            font-weight: 400;
+            color: #eeeeee;
+        }
+
+        /* Knoppen op normaal formaat */
+        .links-container {
+            width: 100%;
+            max-width: 320px; /* Mooi compact formaat */
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 60px; /* Vaste hoogte voor strakke look */
+            border-radius: 50px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            background-color: #000;
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            overflow: hidden;
+        }
+
+        .btn img {
+            max-height: 100%;
+            width: auto;
+            object-fit: contain;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+        }
+
+        .btn-tiktok:hover {
+            border-color: var(--neon-cyan);
+            box-shadow: 0 0 20px var(--neon-cyan);
+        }
+
+        .btn-neox:hover {
+            border-color: var(--neon-pink);
+            box-shadow: 0 0 20px var(--neon-pink);
+        }
+
+        @media (max-width: 600px) {
+            .header-title-neon { font-size: 2.8rem; }
+            .bio { font-size: 0.95rem; }
+        }
+
+        footer {
+            margin-top: auto;
+            padding: 30px;
+            font-size: 0.8rem;
+            opacity: 0.4;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="header-title-neon">TheBanglaBoss</h1>
+    </header>
+
+    <div class="bio">
+        <p>Phuket's wild side. 🇹🇭</p>
+        <p>The real, 🍋‍🟩 raw, & unscripted madness of 🙏 Bangla Road 🙏</p>
+        <p>The 1 and only Dexterbot</p>
+        <p><strong>💸 have respect or eject 💸</strong></p>
+    </div>
+
+    <div class="links-container">
+        <a href="https://www.tiktok.com/@thethaiconnection2.0?_r=1&_t=ZG-957zRLOmS4P" class="btn btn-tiktok" target="_blank">
+            <img src="tiktok.png" alt="TikTok">
+        </a>
+
+        <a href="https://NeoXchaT.com" class="btn btn-neox" target="_blank">
+            <img src="neoxchat.png" alt="NeoXchaT">
+        </a>
+    </div>
+
+    <footer>
+        &copy; 2026 Banglaboss
+    </footer>
+
+</body>
+</html>
